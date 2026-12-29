@@ -85,7 +85,7 @@ Aqui estão algumas das ferramentas e linguagens com as quais tenho afinidade ou
 
 ### :link: Social
 
-Se quiser trocar uma ideia sobre tecnologia, oportunidades ou projetos:
+Para contato, trocas de conhecimento, discussões técnicas e oportunidades na área de desenvolvimento:
 
 <a href="https://www.linkedin.com/in/eduardocarvalho1108/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
