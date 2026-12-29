@@ -24,6 +24,7 @@ Aqui estão algumas das ferramentas e linguagens com as quais tenho afinidade ou
       <img src="https://shields.io/badge/TypeScript-3178C6?logo=TypeScript&logoColor=FFF&style=for-the-badge" alt="TypeScript"/>
       <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=unity&logoColor=white)" alt="CSharp"/>
       <img src="https://img.shields.io/badge/springboot-000000?style=for-the-badge&logo=springboot&logoColor=green" alt="SpringBoot"/>
+      <img src="https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity"/>
     </td>
   </tr>
   <tr>
