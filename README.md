@@ -64,9 +64,11 @@ Aqui estão algumas das ferramentas e linguagens com as quais tenho afinidade ou
 
 ### 📌 Projetos em Destaque
 
-* **[ProjetoNeki](SEU_LINK_AQUI)**: Sistema back-end desenvolvido em Java.
-* **[ProjetoNekiFrontEnd](SEU_LINK_AQUI)**: Interface web moderna e interativa desenvolvida em JavaScript.
-* **[Projetos DevClub](SEU_LINK_AQUI)**: (Atualmente em desenvolvimento) Coleção de desafios e projetos práticos focados em desenvolvimento web.
+* **[ProjetoNeki](https://github.com/EduardoCarvalho-lab/ProjetoNeki)**: Sistema back-end desenvolvido em Java.
+* **[ProjetoNekiFrontEnd](https://github.com/EduardoCarvalho-lab/ProjetoNekiFrontEnd)**: Interface web moderna e interativa desenvolvida em JavaScript.
+* **[Solidity](https://github.com/EduardoCarvalho-lab/Solidity)**: Contratos inteligentes desenvolvidos em Solidity com tecnologia blockchain.
+* **[projeto-sds3](https://github.com/EduardoCarvalho-lab/projeto-sds3)**: Projeto completo em Java Spring Boot desenvolvido em imersão da SDS.
+* **[Projetos DevClub](https://github.com/EduardoCarvalho-lab/DevClub-desafio-curso-frontend)**: (Atualmente em desenvolvimento) Coleção de desafios e projetos práticos focados em desenvolvimento web.
 
 ---
 
